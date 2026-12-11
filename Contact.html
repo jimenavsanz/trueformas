@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Support + Contact | Trueformas</title>
     <link rel="stylesheet" href="styles.css" />
+    <script src="assets/contact-form.js" defer></script>
   </head>
   <body class="contact-page">
     <header class="site-header">
@@ -159,6 +160,7 @@
           >
             <input type="hidden" name="_subject" value="New Trueformas contact and research interest" />
             <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_url" value="https://www.trueformas.com/" />
             <input type="text" name="_honey" style="display: none" tabindex="-1" autocomplete="off" aria-hidden="true" />
             <fieldset class="support-interest-options">
               <legend class="support-field-label">I'm interested because...</legend>
@@ -237,10 +239,11 @@
               </button>
               <p class="support-form-note">
                 Or email
-                <a href="mailto:vergarasanzj@appstate.edu">vergarasanzj@appstate.edu</a>
+                <a id="contact-email-fallback" href="mailto:vergarasanzj@appstate.edu">vergarasanzj@appstate.edu</a>
                 directly.
               </p>
             </div>
+            <p id="contact-form-status" class="support-form-note" role="status" aria-live="polite" aria-atomic="true"></p>
             <p class="support-form-note">
               Trueformas will respond as soon as possible.
             </p>
