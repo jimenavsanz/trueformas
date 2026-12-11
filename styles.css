@@ -2811,11 +2811,23 @@ main {
   margin-top: 0.2rem;
 }
 
+.support-form-actions .cta-button {
+  min-height: 2.75rem;
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
 .support-form-note {
   margin: 0;
   color: #566266;
   font-size: 0.95rem;
   line-height: 1.5;
+}
+
+.support-form-note a {
+  color: inherit;
+  overflow-wrap: anywhere;
 }
 
 @media (max-width: 900px) {
